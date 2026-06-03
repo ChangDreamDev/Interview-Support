@@ -1,0 +1,542 @@
+.interview-preparation {
+  background: white;
+  border-right: 1px solid #e0e0e0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.preparation-header {
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.preparation-header h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn-start-interview {
+  padding: 8px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-start-interview:hover {
+  background: #45a049;
+}
+
+.btn-start-interview.btn-stop-interview {
+  background: #f44336;
+}
+
+.btn-start-interview.btn-stop-interview:hover {
+  background: #da190b;
+}
+
+.mode-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mode-toggle label {
+  font-size: 14px;
+  color: #666;
+}
+
+.mode-toggle button {
+  padding: 6px 12px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.mode-toggle button.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.preparation-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.preparation-section {
+  margin-bottom: 30px;
+}
+
+.preparation-section h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #333;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 6px;
+}
+
+.section-header-with-badge {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.section-header-with-badge h3 {
+  margin-bottom: 0;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.context-status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.context-status-badge.trained {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.context-status-badge.not-trained {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.context-status-badge svg {
+  width: 10px;
+  height: 10px;
+}
+
+.preparation-section textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+
+.preparation-section textarea:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+}
+
+.btn-update-context {
+  margin-top: 10px;
+  padding: 8px 20px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+.btn-update-context:hover {
+  background: #5568d3;
+}
+
+.train-section {
+  margin-top: 15px;
+}
+
+.btn-train {
+  padding: 10px 20px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.btn-train:hover:not(:disabled) {
+  background: #45a049;
+}
+
+.btn-train:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.training-results {
+  margin-top: 10px;
+  font-size: 12px;
+}
+
+.training-results .success {
+  color: #4caf50;
+  margin-bottom: 4px;
+}
+
+.training-results .error {
+  color: #f44336;
+  margin-bottom: 4px;
+}
+
+.pre-question-input {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.pre-question-input input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.pre-question-input input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.pre-question-input button {
+  padding: 8px 16px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.pre-question-input button:hover {
+  background: #5568d3;
+}
+
+.pre-questions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pre-question-item {
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  border-left: 3px solid #667eea;
+}
+
+.pre-question-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.pre-question-header strong {
+  color: #333;
+  font-size: 14px;
+  flex: 1;
+}
+
+.btn-delete {
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-delete svg {
+  width: 14px;
+  height: 14px;
+}
+
+.btn-delete:hover {
+  background: #da190b;
+}
+
+.pre-question-answer {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.pre-question-answer strong {
+  color: #333;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 20px;
+  color: #999;
+  font-style: italic;
+}
+
+.loading-files {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.uploaded-files-section {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.uploaded-files-section h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+.uploaded-files-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.uploaded-file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0;
+  transition: background 0.2s ease;
+}
+
+.uploaded-file-item:hover {
+  background: #f0f0f0;
+}
+
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.file-icon {
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.file-icon svg {
+  width: 20px;
+  height: 20px;
+  color: #667eea;
+}
+
+.file-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.file-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.file-name {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.file-size {
+  font-size: 12px;
+  color: #999;
+}
+
+.file-error {
+  font-size: 12px;
+  color: #f44336;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.file-error svg {
+  width: 12px;
+  height: 12px;
+}
+
+.file-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.error-badge {
+  padding: 4px 8px;
+  background: #ffebee;
+  color: #c62828;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.trained-badge {
+  padding: 4px 8px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  margin-left: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.trained-badge svg {
+  width: 10px;
+  height: 10px;
+}
+
+.training-badge {
+  padding: 4px 8px;
+  background: #fff3e0;
+  color: #e65100;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.training-badge svg {
+  width: 10px;
+  height: 10px;
+}
+
+.training-badge .spinning {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.failed-badge {
+  padding: 4px 8px;
+  background: #ffebee;
+  color: #c62828;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.failed-badge svg {
+  width: 10px;
+  height: 10px;
+}
+
+.delete-file-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+  opacity: 0.7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.delete-file-btn svg {
+  width: 16px;
+  height: 16px;
+  color: #d32f2f;
+}
+
+.delete-file-btn:hover {
+  background: #ffebee;
+  opacity: 1;
+}
+
+.retrain-file-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+  opacity: 0.7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 4px;
+}
+
+.retrain-file-btn:hover:not(:disabled) {
+  background: #e3f2fd;
+  opacity: 1;
+}
+
+.retrain-file-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.retrain-file-btn svg {
+  width: 16px;
+  height: 16px;
+  color: #1976d2;
+}
+

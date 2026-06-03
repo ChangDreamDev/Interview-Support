@@ -1,0 +1,36 @@
+.loading-spinner-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+.loading-spinner.small {
+  font-size: 14px;
+}
+
+.loading-spinner.medium {
+  font-size: 18px;
+}
+
+.loading-spinner.large {
+  font-size: 24px;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.loading-text {
+  font-size: 14px;
+  color: #666;
+}
+

@@ -1,0 +1,202 @@
+.App {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.App-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.App-header h1 {
+  margin: 0 0 5px 0;
+  font-size: 28px;
+}
+
+.App-header p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 14px;
+}
+
+.interview-status {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.status-indicator {
+  color: #4caf50;
+  font-size: 16px;
+  animation: pulse 2s infinite;
+  display: flex;
+  align-items: center;
+}
+
+.status-indicator svg {
+  width: 12px;
+  height: 12px;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.start-interview-section {
+  padding: 20px;
+  border-top: 1px solid #e0e0e0;
+  background: white;
+  display: flex;
+  justify-content: center;
+}
+
+.btn-start-interview {
+  padding: 12px 32px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn-start-interview:hover {
+  background: #45a049;
+}
+
+.App-container {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.App-sidebar {
+  width: 300px;
+  background: white;
+  border-right: 1px solid #e0e0e0;
+  overflow: hidden;
+  position: relative;
+  transition: width 0.3s ease;
+}
+
+.App-sidebar.collapsed {
+  width: 50px;
+}
+
+.sidebar-toggle-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-toggle-btn:hover {
+  background: #5568d3;
+}
+
+.sidebar-toggle-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+.App-sidebar.collapsed .sidebar-toggle-btn {
+  right: 9px;
+  left: 9px;
+  width: auto;
+}
+
+.App-preparation {
+  display: flex;
+  flex-shrink: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.App-empty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+.empty-message {
+  text-align: center;
+  color: #666;
+}
+
+.empty-message h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.sidebar-section {
+  margin-bottom: 30px;
+}
+
+.sidebar-section h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #333;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 8px;
+}
+
+.App-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 400px;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .App-container {
+    flex-direction: column;
+  }
+
+  .App-sidebar {
+    width: 100%;
+    max-height: 300px;
+  }
+}
+
